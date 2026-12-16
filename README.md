@@ -158,13 +158,13 @@ K Vidya
 Project: Expense & EMI Tracker## Application Screenshots
 
 ### Dashboard
-![Dashboard](images/dashboard.jpeg)
+![Dashboard](dashboard.jpeg)
 
 ### Expense Management
-![Expense Management](images/emi-payments.jpeg)
+![Expense Management](emi-payments.jpeg)
 
 ### Loan Management
-![Loan Management](images/expenses.jpeg)
+![Loan Management](expenses.jpeg)
 
 ### EMI Payment Management
-![EMI Payments](images/loans.jpeg)
+![EMI Payments](loans.jpeg)

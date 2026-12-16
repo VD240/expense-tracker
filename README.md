@@ -161,10 +161,10 @@ Project: Expense & EMI Tracker## Application Screenshots
 ![Dashboard](images/dashboard.jpeg)
 
 ### Expense Management
-![Expense Management](images/expenses.jpeg)
+![Expense Management](images/emi-payments.jpeg)
 
 ### Loan Management
-![Loan Management](images/loans.jpeg)
+![Loan Management](images/expenses.jpeg)
 
 ### EMI Payment Management
-![EMI Payments](images/emi-payments.jpeg)
+![EMI Payments](images/loans.jpeg)

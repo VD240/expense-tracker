@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Payments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Expense & EMI Tracker</h1>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="expenses.html">Expenses</a>
+            <a href="loans.html">Loans</a>
+            <a href="emi-payments.html">EMI Payments</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>EMI Payment Management</h2>
+
+        <section>
+            <h3>Payment Summary</h3>
+
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h4>Total Payments</h4>
+                    <h2 id="totalPayments">0</h2>
+                </div>
+
+                <div class="card">
+                    <h4>Paid EMIs</h4>
+                    <h2 id="paidPayments">0</h2>
+                </div>
+
+                <div class="card">
+                    <h4>Pending EMIs</h4>
+                    <h2 id="pendingPayments">0</h2>
+                </div>
+
+                <div class="card">
+                    <h4>Overdue EMIs</h4>
+                    <h2 id="overduePayments">0</h2>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>All EMI Payments</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Loan ID</th>
+                        <th>Amount</th>
+                        <th>Due Date</th>
+                        <th>Payment Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="paymentsTable">
+                    <tr>
+                        <td colspan="6">Loading payments...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="emi-payments.js"></script>
+
+</body>
+</html>

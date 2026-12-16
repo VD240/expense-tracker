@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Expenses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Expense & EMI Tracker</h1>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="expenses.html">Expenses</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Manage Expenses</h2>
+
+        <section>
+            <h3>Add New Expense</h3>
+
+            <form id="expenseForm">
+                <input type="text" id="title"
+                       placeholder="Expense title" required>
+
+                <input type="number" id="amount"
+                       placeholder="Amount" min="0.01"
+                       step="0.01" required>
+
+                <input type="text" id="category"
+                       placeholder="Category" required>
+
+                <input type="date" id="expenseDate" required>
+				
+				<button type="submit">Save Expense</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h3>All Expenses</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="expensesTable">
+                    <tr>
+                        <td colspan="5">Loading expenses...</td>
+                    </tr>
+                </tbody>
+            </table>
+			
+        </section>
+    </main>
+
+    <script src="expenses.js"></script>
+</body>
+</html>

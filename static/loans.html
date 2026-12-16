@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Loans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Expense & EMI Tracker</h1>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="expenses.html">Expenses</a>
+            <a href="loans.html">Loans</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Manage Loans</h2>
+		<section>
+		    <h3>EMI Calculator</h3>
+
+		    <form id="emiCalculatorForm">
+
+		        <input type="number"
+		               id="calcPrincipal"
+		               placeholder="Loan Amount (₹)"
+		               min="0.01"
+		               step="0.01"
+		               required>
+
+		        <input type="number"
+		               id="calcInterest"
+		               placeholder="Annual Interest Rate (%)"
+		               min="0"
+		               step="0.01"
+		               required>
+
+		        <input type="number"
+		               id="calcTenure"
+		               placeholder="Tenure (Months)"
+		               min="1"
+		               required>
+
+		        <button type="submit">Calculate EMI</button>
+
+		    </form>
+
+		    <div id="emiResult">
+		        Your EMI result will appear here.
+		    </div>
+		</section>
+
+        <section>
+            <h3>Add New Loan</h3>
+
+            <form id="loanForm">
+
+                <input type="text" id="lenderName"
+                       placeholder="Bank / Lender Name" required>
+
+                <input type="text" id="loanType"
+                       placeholder="Loan Type (Home, Car, Personal)" required>
+
+                <input type="number" id="principalAmount"
+                       placeholder="Loan Amount" min="0.01"
+                       step="0.01" required>
+
+                <input type="number" id="annualInterestRate"
+                       placeholder="Annual Interest Rate (%)"
+                       min="0" step="0.01" required>
+
+                <input type="number" id="tenureMonths"
+                       placeholder="Tenure in Months"
+                       min="1" required>
+
+                <input type="date" id="startDate" required>
+
+                <button type="submit">Save Loan</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h3>All Loans</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Lender</th>
+                        <th>Loan Type</th>
+                        <th>Principal</th>
+                        <th>Interest</th>
+                        <th>Tenure</th>
+                        <th>Start Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="loansTable">
+                    <tr>
+                        <td colspan="7">Loading loans...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="loans.js"></script>
+
+</body>
+</html>

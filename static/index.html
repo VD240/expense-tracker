@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense & EMI Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            Expense<span>&</span>EMI
+        </div>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Expenses</a>
+            <a href="#">Loans</a>
+            <a href="#">EMI Payments</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <h1>Financial Dashboard</h1>
+                <p>Track your expenses, loans and EMI payments.</p>
+            </div>
+
+            <div class="date" id="currentDate"></div>
+        </section>
+
+        <section class="dashboard-grid">
+
+            <div class="card">
+                <p>Monthly Expenses</p>
+                <h2 id="monthlyExpenses">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Total Loans</p>
+                <h2 id="totalLoans">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Total Loan Principal</p>
+                <h2 id="totalLoanPrincipal">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Outstanding Principal</p>
+                <h2 id="outstandingPrincipal">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Paid EMIs</p>
+                <h2 id="paidEmis">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Pending EMIs</p>
+                <h2 id="pendingEmis">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Overdue EMIs</p>
+                <h2 id="overdueEmis">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <p>Total Paid EMI Amount</p>
+                <h2 id="paidEmiAmount">Loading...</h2>
+            </div>
+
+        </section>
+       
+		<!-- Charts Section -->
+		<section class="charts-section">
+
+		    <div class="chart-card">
+		        <h3>Category Breakdown</h3>
+		        <p>Expenses by category</p>
+
+		        <div id="categoryChart" class="chart-container">
+		            Loading chart...
+		        </div>
+		    </div>
+
+		    <div class="chart-card">
+		        <h3>Expense Trends</h3>
+		        <p>Monthly expense overview</p>
+
+		        <div id="expenseTrendChart" class="chart-container">
+		            Loading chart...
+		        </div>
+		    </div>
+
+		</section>
+
+		<!-- Recent Transactions -->
+		<section class="transactions-card">
+
+		    <h3>Recent Transactions</h3>
+
+		    <table>
+		        <thead>
+		            <tr>
+		                <th>Title</th>
+		                <th>Category</th>
+		                <th>Amount</th>
+		                <th>Date</th>
+		            </tr>
+		        </thead>
+
+		        <tbody id="transactionsTable">
+		            <tr
+
+		                <td colspan="4">Loading transactions...</td>
+		            </tr>
+		     
+				   </tbody>
+		    </table>
+
+		</section>
+		
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
